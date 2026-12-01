@@ -32,16 +32,16 @@
 
 ## Стек технологий
 
-• Язык: Kotlin
-• Архитектура: MVVM (Model-View-ViewModel)
-• UI: Jetpack Compose (Material 3)
-• Навигация: Navigation Compose
-• База данных и хранилище: Room (локальная БД SQLite), Preferences DataStore
-• Асинхронность: Kotlin Coroutines и StateFlow
-• Фоновые задачи и уведомления: AlarmManager, BroadcastReceiver (AlarmReceiver), NotificationCompat, FileProvider
-• Генерация документов: Android PdfDocument API
-• Тестирование: JUnit 4
-• Сборка и API: Gradle (Kotlin DSL), KSP, Min SDK 26 (Android 8.0) / Target SDK 36 (Android 16)
+• Язык: Kotlin   
+• Архитектура: MVVM (Model-View-ViewModel)   
+• UI: Jetpack Compose (Material 3)   
+• Навигация: Navigation Compose   
+• База данных и хранилище: Room (локальная БД SQLite), Preferences DataStore   
+• Асинхронность: Kotlin Coroutines и StateFlow   
+• Фоновые задачи и уведомления: AlarmManager, BroadcastReceiver (AlarmReceiver), NotificationCompat, FileProvider   
+• Генерация документов: Android PdfDocument API   
+• Тестирование: JUnit 4   
+• Сборка и API: Gradle (Kotlin DSL), KSP, Min SDK 26 (Android 8.0) / Target SDK 36 (Android 16)   
 
 ### ♡━━━━━━━━━━━━━━♡  
 
